@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "lowendoptimizer",
+  "version": "${version}",
+  "name": "LowEnd Optimizer",
+  "description": "Lightweight client optimizations for low-end 4GB phones. Applies a low-spec preset, culls far particles/entities, and guards memory.",
+  "authors": ["LukeiscoolDEV"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.lukeiscooldev.lowend.LowEndOptimizer"]
+  },
+  "mixins": ["lowendoptimizer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
