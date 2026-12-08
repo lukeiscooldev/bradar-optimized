@@ -30,7 +30,7 @@ public class LowEndOptimizer implements ClientModInitializer {
         openOptionsKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
             "key.lowendoptimizer.options",
             InputUtil.Type.KEYSYM,
-            GLFW.KEY_O,
+           GLFW.GLFW_KEY_O,
             "category.lowendoptimizer"
         ));
 
